@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.1.9](https://github.com/developmentseed/titiler-cmr/compare/v1.1.8...v1.1.9) (2026-12-04)
+
+
+### Bug Fixes
+
+* keep no-step timeseries steps within the temporal range ([#353](https://github.com/developmentseed/titiler-cmr/issues/353)) ([6ead595](https://github.com/developmentseed/titiler-cmr/commit/6ead59501e7ef6549de9a3d1e367fd594c33beb7))
+* return 400 for a malformed temporal used by sel {datetime} ([#374](https://github.com/developmentseed/titiler-cmr/issues/374)) ([9257655](https://github.com/developmentseed/titiler-cmr/commit/92576559adf3c03996dfb5a45eb149b3f6aa02b9)), closes [#358](https://github.com/developmentseed/titiler-cmr/issues/358)
+
 ## [1.1.8](https://github.com/developmentseed/titiler-cmr/compare/v1.1.7...v1.1.8) (2026-12-02)
 
 
